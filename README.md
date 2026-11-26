@@ -18,7 +18,7 @@ The assessment involved examining website security, testing authentication mecha
 
 During the assessment, several security weaknesses were identified that could potentially expose confidential medical, employee, and organizational information.
 
-##🎯 Project Objectives
+## 🎯 Project Objectives
 
 The main objectives of this penetration testing assessment were:
 
@@ -33,7 +33,7 @@ The main objectives of this penetration testing assessment were:
 - Analyze exposed employee and shareholder information.
 - Document security findings and suggest appropriate remediation measures.
 
-##🔍 Methodology & Assessment Phases
+## 🔍 Methodology & Assessment Phases
 
 The assessment was organized into four major phases.
 
@@ -83,7 +83,7 @@ The assessment was organized into four major phases.
 | robots.txt | Website reconnaissance |
 | SQL Database Backup | Database structure and information analysis |
 
-##🚨 Key Security Findings
+## 🚨 Key Security Findings
 
 The assessment identified the following vulnerabilities and security weaknesses:
 
@@ -113,7 +113,7 @@ The assessment identified the following vulnerabilities and security weaknesses:
 
 **Shareholder Data Exposure:** The backup also contained 10 shareholder records, including ownership percentages and share classifications.
 
-##⚠️ Potential Security Impact
+## ⚠️ Potential Security Impact
 
 The identified vulnerabilities could result in:
 
